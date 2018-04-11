@@ -1,1 +1,1 @@
-Welcome to the Workaround wiki!
+# **Some Examples in Java code**
