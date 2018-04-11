@@ -28,6 +28,7 @@ import org.apache.http.util.EntityUtils;
  * Code copied from: http://literatejava.com/networks/ignore-ssl-certificate-errors-apache-httpclient-4-4/
  * 
  * This code will not work with OSX JVM 1.6 but does seem to work with Oracle 1.8 on OSX
+ * the method SSLConnectionSocketFactory.ALLOW_ALL_HOSTNAME_VERIFIER is deprecated on HttpClient 4.5. Use NoopHostnameVerifier.INSTANCE instead
  */
 public class TestHttpClient45IgnoreSSLErrors
 {
