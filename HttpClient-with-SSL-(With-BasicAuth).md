@@ -1,5 +1,7 @@
 # MyHttpClientWithBasicAuth.java 
 
+// https://gist.github.com/Cyclenerd/41c737ee4b6ee4c767947af790d09e2c
+
 import javax.net.ssl.SSLContext;
 import java.security.cert.CertificateException;
 import java.security.cert.X509Certificate;
